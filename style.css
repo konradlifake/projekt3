@@ -1,0 +1,9 @@
+html {background-color: black;}
+p {
+    text-align: center;
+    font-family: roboto;
+    padding: 10px;
+    color:  white;
+    letter-spacing: 5px;
+    word-spacing: 30px;
+}
